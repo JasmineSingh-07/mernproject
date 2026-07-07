@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EstateMatch — Real Estate Recommendation Portal (MERN Stack)
 
 A full-stack real estate portal that recommends properties using a **weighted
@@ -131,3 +132,6 @@ property comparison, Google Maps/Leaflet integration, dark mode). The core
 architecture (MVC backend, JWT auth, weighted recommendation engine, full
 CRUD admin panel) is intact and it's straightforward to layer those extras on
 top later — happy to add any of them if you want.
+=======
+# mernproject
+>>>>>>> ef3a04b558fa56af0780fa6f0cce8568f640d353
