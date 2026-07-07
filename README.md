@@ -124,14 +124,9 @@ scores:
 Properties are sorted by total score and the **top 5** are returned with their
 match percentage.
 
-## Notes on the "easier" simplifications
 
-To keep this buildable and maintainable as a CV project, a few of the original
-bonus/stretch items were left out (Cloudinary image uploads, EMI calculator,
-property comparison, Google Maps/Leaflet integration, dark mode). The core
-architecture (MVC backend, JWT auth, weighted recommendation engine, full
-CRUD admin panel) is intact and it's straightforward to layer those extras on
-top later — happy to add any of them if you want.
+
+
 =======
 # mernproject
 >>>>>>> ef3a04b558fa56af0780fa6f0cce8568f640d353
